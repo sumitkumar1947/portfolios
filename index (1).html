@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumit Kumar | ECE Engineer & Physics Enthusiast</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Oxanium:wght@300;400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Particle Canvas Background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Grid Overlay -->
+  <div class="grid-overlay"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>SK<span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-tag"><span class="dot"></span> Available for Internships & Collaborations</div>
+      <h1 class="hero-title">
+        <span class="line1">Sumit</span>
+        <span class="line2">Kumar</span>
+      </h1>
+      <div class="hero-subtitle">
+        <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        ECE student at <strong>MRIIRS</strong> — bridging the worlds of quantum physics, embedded systems, and intelligent machines. I build things that matter.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Technologies</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Curiosity</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">ECE</span><span class="stat-label">Engineer</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-system">
+        <div class="nucleus">
+          <div class="nucleus-inner">SK</div>
+        </div>
+        <div class="orbit orbit-1">
+          <div class="electron e1">
+            <div class="electron-dot"></div>
+          </div>
+        </div>
+        <div class="orbit orbit-2">
+          <div class="electron e2">
+            <div class="electron-dot"></div>
+          </div>
+        </div>
+        <div class="orbit orbit-3">
+          <div class="electron e3">
+            <div class="electron-dot"></div>
+          </div>
+        </div>
+        <div class="orbit-label ol1">Python</div>
+        <div class="orbit-label ol2">Quantum</div>
+        <div class="orbit-label ol3">Arduino</div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2>About Me</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="about-lead">
+          I'm a passionate <strong>Electronics & Communication Engineer</strong> with a deep love for physics and mathematics — the languages the universe speaks.
+        </p>
+        <p>
+          My journey spans from soldering circuits on Arduino boards to writing Python scripts for machine learning models, from exploring the strange world of quantum mechanics to deploying applications on cloud infrastructure.
+        </p>
+        <p>
+          I believe the best engineers are those who understand <em>why</em> things work — not just <em>how</em>. That's what physics gives you: a mental model of reality that makes everything else click into place.
+        </p>
+        <div class="about-tags">
+          <span class="tag">Physics Enthusiast</span>
+          <span class="tag">Math Lover</span>
+          <span class="tag">Open Source</span>
+          <span class="tag">Continuous Learner</span>
+        </div>
+      </div>
+      <div class="about-card">
+        <div class="card-inner">
+          <div class="card-row">
+            <span class="card-label">Name</span>
+            <span class="card-val">Sumit Kumar</span>
+          </div>
+          <div class="card-row">
+            <span class="card-label">Institute</span>
+            <span class="card-val">MRIIRS</span>
+          </div>
+          <div class="card-row">
+            <span class="card-label">Branch</span>
+            <span class="card-val">ECE</span>
+          </div>
+          <div class="card-row">
+            <span class="card-label">Focus</span>
+            <span class="card-val">AI / Quantum / Embedded</span>
+          </div>
+          <div class="card-row">
+            <span class="card-label">Email</span>
+            <span class="card-val card-email">sumitkumar122630@gmail.com</span>
+          </div>
+          <div class="card-row">
+            <span class="card-label">Status</span>
+            <span class="card-val status-open"><span class="pulse"></span> Open to Opportunities</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2>Skills & Tech Stack</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-category">
+        <div class="skill-cat-icon">⚛</div>
+        <h3>Physics & Mathematics</h3>
+        <div class="skill-items">
+          <div class="skill-item">
+            <span class="skill-name">Classical Mechanics</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Electrodynamics</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Linear Algebra & Calculus</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Quantum Mechanics</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <div class="skill-cat-icon">💻</div>
+        <h3>Programming</h3>
+        <div class="skill-items">
+          <div class="skill-item">
+            <span class="skill-name">Python</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">C / C++</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Arduino (C/C++)</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Bash / Linux</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <div class="skill-cat-icon">🤖</div>
+        <h3>AI & Machine Learning</h3>
+        <div class="skill-items">
+          <div class="skill-item">
+            <span class="skill-name">Machine Learning</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">NumPy / Pandas</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">TensorFlow / Keras</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Data Visualization</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <div class="skill-cat-icon">🔌</div>
+        <h3>Hardware & Embedded</h3>
+        <div class="skill-items">
+          <div class="skill-item">
+            <span class="skill-name">Arduino</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Raspberry Pi</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Circuit Design</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Sensors & Actuators</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <div class="skill-cat-icon">☁</div>
+        <h3>Cloud & DevOps</h3>
+        <div class="skill-items">
+          <div class="skill-item">
+            <span class="skill-name">Cloud Computing</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Git & GitHub</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">AWS Fundamentals</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="55"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Docker Basics</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="50"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <div class="skill-cat-icon">🔬</div>
+        <h3>Emerging Tech</h3>
+        <div class="skill-items">
+          <div class="skill-item">
+            <span class="skill-name">Quantum Computing</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Qiskit (IBM)</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="52"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Signal Processing</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="68"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">IoT Systems</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="74"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2>Projects</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card featured">
+        <div class="project-tag">Featured</div>
+        <div class="project-icon">🤖</div>
+        <h3>ML-Based Signal Classifier</h3>
+        <p>Designed a machine learning pipeline to classify ECG and analog signals using Python. Implemented feature extraction, model training with scikit-learn, and real-time prediction dashboard.</p>
+        <div class="project-tech">
+          <span>Python</span><span>scikit-learn</span><span>NumPy</span><span>Matplotlib</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="proj-link">GitHub →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">🌡️</div>
+        <h3>Smart IoT Weather Station</h3>
+        <p>Built an IoT weather monitoring system using Arduino and Raspberry Pi that collects temperature, humidity and pressure data, then pushes it to a cloud dashboard in real-time.</p>
+        <div class="project-tech">
+          <span>Arduino</span><span>Raspberry Pi</span><span>Python</span><span>MQTT</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="proj-link">GitHub →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">⚛️</div>
+        <h3>Quantum Circuit Simulator</h3>
+        <p>Implemented basic quantum gates and circuits using Qiskit. Simulated Grover's algorithm and Bell state entanglement, with visual output of quantum state probabilities.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Qiskit</span><span>IBM Quantum</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="proj-link">GitHub →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">📡</div>
+        <h3>RFID Attendance System</h3>
+        <p>Developed an automated attendance management system using RFID tags and Arduino, storing records in a database and generating daily reports via a Python backend.</p>
+        <div class="project-tech">
+          <span>Arduino</span><span>RFID</span><span>Python</span><span>SQLite</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="proj-link">GitHub →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">🧮</div>
+        <h3>Physics Simulation Engine</h3>
+        <p>Built interactive simulations of classical mechanics phenomena — pendulums, projectile motion, orbital dynamics — using Python and Matplotlib for visualization and analysis.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Matplotlib</span><span>NumPy</span><span>SciPy</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="proj-link">GitHub →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">☁️</div>
+        <h3>Cloud Data Pipeline</h3>
+        <p>Designed and deployed a serverless data ingestion pipeline on AWS to process sensor data from IoT devices, with automated alerting and visualization via dashboards.</p>
+        <div class="project-tech">
+          <span>AWS Lambda</span><span>S3</span><span>Python</span><span>IoT Core</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="proj-link">GitHub →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION SECTION -->
+  <section id="education">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2>Education</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-year">2022 – 2026</div>
+          <h3>B.Tech — Electronics & Communication Engineering</h3>
+          <span class="timeline-institution">Manav Rachna International Institute of Research and Studies (MRIIRS)</span>
+          <p>Core coursework in signals & systems, analog & digital electronics, communication systems, embedded systems, and electromagnetic theory. Complemented by self-driven learning in AI/ML and quantum computing.</p>
+          <div class="timeline-tags">
+            <span>ECE</span><span>VLSI</span><span>Signals & Systems</span><span>Embedded</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-year">2020 – 2022</div>
+          <h3>Senior Secondary (12th) — Science Stream</h3>
+          <span class="timeline-institution">Physics, Chemistry, Mathematics — CBSE Board</span>
+          <p>Built a rock-solid foundation in physics and mathematics. Developed deep intuition for problem-solving that continues to drive my engineering approach today.</p>
+          <div class="timeline-tags">
+            <span>Physics</span><span>Mathematics</span><span>Chemistry</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Certifications -->
+    <div class="certs-section">
+      <h3 class="certs-title">Certifications & Learning</h3>
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-icon">🏅</div>
+          <span>Machine Learning — Coursera / Andrew Ng</span>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🏅</div>
+          <span>Cloud Computing Fundamentals — AWS</span>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🏅</div>
+          <span>Quantum Computing — IBM Qiskit</span>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🏅</div>
+          <span>Python for Data Science — NPTEL</span>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🏅</div>
+          <span>IoT and Embedded Systems — MRIIRS</span>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🏅</div>
+          <span>Deep Learning Specialization — deeplearning.ai</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2>Get In Touch</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-container">
+      <div class="contact-left">
+        <p class="contact-lead">Whether it's a project, an internship, a research collaboration, or just a conversation about physics — I'm always happy to connect.</p>
+        <div class="contact-links">
+          <a href="mailto:sumitkumar122630@gmail.com" class="contact-item">
+            <div class="contact-item-icon">✉</div>
+            <div>
+              <span class="contact-item-label">Email</span>
+              <span class="contact-item-val">sumitkumar122630@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://github.com/" target="_blank" class="contact-item">
+            <div class="contact-item-icon">⌥</div>
+            <div>
+              <span class="contact-item-label">GitHub</span>
+              <span class="contact-item-val">github.com/sumitkumar</span>
+            </div>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" class="contact-item">
+            <div class="contact-item-icon">in</div>
+            <div>
+              <span class="contact-item-label">LinkedIn</span>
+              <span class="contact-item-val">Connect with me</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Jane Doe" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="jane@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="I'd love to collaborate on..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Send Message →</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo"><span class="logo-bracket">[</span>SK<span class="logo-bracket">]</span></div>
+      <p class="footer-text">Designed & built by Sumit Kumar · ECE Engineer · MRIIRS</p>
+      <p class="footer-quote">"The most beautiful thing we can experience is the mysterious." — Einstein</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
